@@ -1,0 +1,36 @@
+[2025-06-27 10:31:23] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751020282_ff8cdf3d/output.xlsx
+[2025-06-27 10:31:23] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751020282_ff8cdf3d/output.xlsx
+[2025-06-27 10:31:23] File "C:\wamp64\www\qrcode/jobs/job_1751020282_ff8cdf3d/output.xlsx" does not exist.
+[2025-06-27 10:31:23] No data
+[2025-06-27 10:31:23] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751020282_ff8cdf3d/output.xlsx
+[2025-06-27 10:31:23] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751020282_ff8cdf3d/output.xlsx
+[2025-06-27 10:31:23] File "C:\wamp64\www\qrcode/jobs/job_1751020282_ff8cdf3d/output.xlsx" does not exist.
+[2025-06-27 10:31:23] No data
+[2025-06-27 10:42:06] generate_pdf.php started.
+[2025-06-27 10:42:06] Using default offset: x=-7.5, y=4.5
+[2025-06-27 10:42:28] generate_pdf.php started.
+[2025-06-27 10:42:28] Using default offset: x=-7.5, y=4.5
+[2025-06-27 10:45:09] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751021108_75b1367b/output.xlsx
+[2025-06-27 10:45:09] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751021108_75b1367b/output.xlsx
+[2025-06-27 10:45:09] File "C:\wamp64\www\qrcode/jobs/job_1751021108_75b1367b/output.xlsx" does not exist.
+[2025-06-27 10:45:09] No data
+[2025-06-27 10:45:09] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751021108_75b1367b/output.xlsx
+[2025-06-27 10:45:09] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751021108_75b1367b/output.xlsx
+[2025-06-27 10:45:09] File "C:\wamp64\www\qrcode/jobs/job_1751021108_75b1367b/output.xlsx" does not exist.
+[2025-06-27 10:45:09] No data
+[2025-06-27 10:57:46] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751021866_a4ed2f06/output.xlsx
+[2025-06-27 10:57:46] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751021866_a4ed2f06/output.xlsx
+[2025-06-27 10:57:46] File "C:\wamp64\www\qrcode/jobs/job_1751021866_a4ed2f06/output.xlsx" does not exist.
+[2025-06-27 10:57:46] No data
+[2025-06-27 10:57:46] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751021866_a4ed2f06/output.xlsx
+[2025-06-27 10:57:46] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751021866_a4ed2f06/output.xlsx
+[2025-06-27 10:57:46] File "C:\wamp64\www\qrcode/jobs/job_1751021866_a4ed2f06/output.xlsx" does not exist.
+[2025-06-27 10:57:46] No data
+[2025-06-27 12:19:16] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751026754_37e9a85d/output.xlsx
+[2025-06-27 12:19:16] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751026754_37e9a85d/output.xlsx
+[2025-06-27 12:19:16] File "C:\wamp64\www\qrcode/jobs/job_1751026754_37e9a85d/output.xlsx" does not exist.
+[2025-06-27 12:19:16] No data
+[2025-06-27 12:19:16] Start PDF gen: C:\wamp64\www\qrcode/jobs/job_1751026754_37e9a85d/output.xlsx
+[2025-06-27 12:19:16] Reading XLSX file: C:\wamp64\www\qrcode/jobs/job_1751026754_37e9a85d/output.xlsx
+[2025-06-27 12:19:16] File "C:\wamp64\www\qrcode/jobs/job_1751026754_37e9a85d/output.xlsx" does not exist.
+[2025-06-27 12:19:16] No data
